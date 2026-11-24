@@ -1,7 +1,7 @@
 # 🛡 WHOAMI
 
 ```bash
-Arty — 19
+Arty — 20
 Breaking systems. Building tools. Automating everything in between.
 ```
 🎓 Engineering Student @ **EPITA** — Class of 2029  
