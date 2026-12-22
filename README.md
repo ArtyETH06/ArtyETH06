@@ -29,6 +29,7 @@ Breaking systems. Building tools. Automating everything in between.
 # 🛠 Tech Arsenal
 
 ## 💻 Languages
+Ngl we don't really care about this anymore, but for the old world people:
 C / C# (very small C++)  
 Python  
 HTML / CSS / JS  
